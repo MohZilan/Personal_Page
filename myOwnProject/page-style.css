@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pixelify+Sans:wght@400..700&display=swap');
+
+*, html{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  font-family: "Pixelify Sans", sans-serif;
+  color: #842A3B;
+  background-color: #EFDEBE;
+  margin: 100px;
+}
+
+#intro{
+    text-align: center;
+    margin: 220px;
+}
+
+#Page1{
+    display: flex;
+    align-items: flex-start;
+    margin: 110px 0px 110px 0px;
+    gap: 30px;
+}
+
+#inPage1{
+    margin-bottom: 3px;
+}
+
+.text-conteiner{
+    max-width: 600px;
+    text-align: center;
+}
+
+#ParagrafPage1{
+    display: contents;
+}
+
+#FotoGwejh{
+    border-style: solid;
+    background-color: #F5DAA7;
+    border-radius: 12px;
+    border-width: 10px;
+}
+
+#Page2{
+    text-align: center;
+    margin-top: 250px;
+    margin-bottom: 250px;
+}
+
+.container{
+    color: #FFD078;
+    display: flex;
+    justify-self: space-around;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 25px;
+    max-width: 4000px;
+}
+
+.box{
+    background-color: #662222;
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.container2{
+    color: #FFD078;
+    display: flex;
+    justify-self: space-around;
+    gap: 20px;
+    justify-content: center;
+    max-width: 4000px;
+}
+
+.Page3{
+    margin-top: 150px;
+    margin-bottom: 50px;
+}
+
+.page4{
+    margin-top: 100px
+    ;
+}
+
+
+
